@@ -186,3 +186,4 @@ head:
 ### 足球
 - 瑞士公平委員會曾裁定，FIFA無法提供2022年卡達世界盃做到碳中和的證據
 - 挪威中場Morten Thorsby曾公開反對FIFA和沙烏地石油公司Aramco的合作關係
+- 愛爾蘭的Bohemian FC曾受合作社理念影響，推動Football for Climate Justice倡議

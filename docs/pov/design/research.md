@@ -63,6 +63,10 @@ head:
 - 將SFR分為向量推力推進（Vectored-thrust propulsion）和仿生推進（Bio-inspired propulsion），前者常採用螺旋槳驅動（Propeller-Driven）
 - Weak Robots：由岡田美智男提出，即「弱いロボット」，認為機器人應保留不完美的特質
 
+### [Fermenting Entanglements: Designing for Mutual Care in the Human-Microbe-AI Triad](https://dl.acm.org/doi/10.1145/3800645.3813094)
+- 米糠床（ぬか床）：日式醃漬基底
+- M-GTA：由木下康仁提出，即「修正版紮根理論」，使用分析工作表作為編碼
+
 ## 研究方法
 - BPMRC：研究經典架構，分為Background、Purpose、Method、Result和Conclusion
 - Reflexive Thematic Analysis：更在意研究者自身的專業想法
@@ -106,6 +110,7 @@ head:
 - Entanglement HCI：人機互動第四派典
     - Thinging：在Donna Haraway的論述中所使用，稱為事態化。表示事物之間的相互交織，常以翻花繩作為比喻。受到Karen Barad提出的Agential Realism及Intra-action影響，重視具有Performative的關係。概念上與人擇原理、超弦理論有些相似
     - Ethico-Onto-Epistemology：由Karen Barad提出，即倫理-本體-知識統一觀，將本體、認識及方法論合而為一。精神上更接近東方
+- Boundary Objects：由Susan Leigh Star與James R. Griesemer提出，能讓不同社群同時使用，進而溝通
 
 ## 專案整理
 
