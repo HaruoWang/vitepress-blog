@@ -67,6 +67,19 @@ head:
 - 米糠床（ぬか床）：日式醃漬基底
 - M-GTA：由木下康仁提出，即「修正版紮根理論」，使用分析工作表作為編碼
 
+### [Walking in My Shoes: An Autoethnography of Techno-Spiritual Practices](https://dl.acm.org/doi/full/10.1145/3706598.3713557)
+- SPIRITED Collective：關於靈性的跨域社群，還有舉辦自己的研討會SPIRITED
+- RERC：宗教經驗研究中心，發源於牛津
+- Techno-spiritual Practices：由人類學家Genevieve Bell所提出，認為HCI可以融入宗教／靈性（R/S）研究
+- CHI EA '13的Spirituality，就曾預測HCI將有更多R/S研究
+- CHI '11的When the implication is not to design (technology)，探討「不設計科技」，呼應James Pierce在CHI '12所談的Undesigning technology
+- CHI '23的Designing for Uncontrollability，由Sara Wolf探討「不可控性」
+- MuC '20的Designing human-god interfaces，重新以物件詮釋七項天主教儀式
+- 10-20 System：定位腦電圖電極的國際標準方法
+- James Turrell: "Light is not so much something that reveals, as it is itself the revelation."
+- Strahan Coleman提過的靈性消費主義（Spiritual Consumerism）和靈性物質主義（Spiritual Materialism）有些相似可討論之處
+- TEI '16的Grasping Cultural Context through Multisensory Interactions，將祈禱堅果（Prayer Nuts）的多感官互動整合起來
+
 ## 研究方法
 - BPMRC：研究經典架構，分為Background、Purpose、Method、Result和Conclusion
 - Reflexive Thematic Analysis：更在意研究者自身的專業想法
@@ -122,6 +135,7 @@ head:
 - GT-MAB：喬治亞理工GTSR開發的自主飛行平台，能透過人臉辨識或手勢追蹤進行互動
 - FLOCK OF：泰國新媒體團隊bit.studio打造的互動魚群裝置，曾於虎之門之丘車站大樓展出
 - Ollie：聽到聲音會拍翅膀的開源機器飛艇，製作步驟詳見pritika.16的[Instructables](https://www.instructables.com/Ollie-a-DIY-autonomous-robotic-blimp/)
+- The Prayer Companion：由William Gaver和Mark Blythe等人設計，整合RSS摘要與社群資訊，為隱修院修女提供代禱服務的器物
 
 ### 科技藝術
 - We Live in an Ocean of Air：由Marshmallow Laser Feast創作，透過感測身體數據滋養加州紅杉

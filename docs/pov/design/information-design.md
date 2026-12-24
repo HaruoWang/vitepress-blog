@@ -15,7 +15,7 @@ head:
       content: 對於臺科大115-1「資訊設計」課程的回應，也是給自己的回顧
   - - meta
     - name: og:image
-      content: /design/ilk.webp
+      content: /design/il1.webp
   - - meta
     - property: twitter:title
       content: 資訊設計是什麼
@@ -24,7 +24,7 @@ head:
       content: 對於臺科大115-1「資訊設計」課程的回應，也是給自己的回顧
   - - meta
     - name: twitter:image
-      content: https://haruowang.vercel.app/design/ilk.webp
+      content: https://haruowang.vercel.app/design/il1.webp
 ---
 
 # 資訊設計是什麼
@@ -51,7 +51,7 @@ Mark Weiser是Ubiquitous Computing一詞的創造者。他早在1991年就認為
 
 比起製作設計物，不如說設計研究為的是知識產出。更有甚者，像Epistemic Artifacts就是為了探問新知或理論而生的物件。在我看來，John Zimmerman等人提出的互動設計研究四大評估標準，便很有開源精神。Process是足以使他人重現研究過程的紀錄，Invention在意這份研究有沒有帶動領域進步，Relevance代表研究者想達到的理想狀態對社會有何意義很重要，Extensibility則是聚焦在研究產出能不能被繼續沿用或改進。不管哪個項目，都是在促進共好，為後人謀福祉。
 
-![Intermediate-level Knowledge](/design/ilk.webp)
+![Intermediate-level Knowledge](/design/il1.webp)
 
 學理和實作之間，有許多工具能幫助設計師梳理觀點。舉凡Guidelines啊、Criticism啊，這些位於中介空間中的做法，由Kristina Höök與Jonas Löwgren合稱為Intermediate-level Knowledge。洞見逐漸成形時，我們會使用一些方式輔助自己。常見如Framing、Focusing和Priming，它們是篩選資料時的濾鏡、從直覺發展概念時的聚焦過程，或者讓人想要向下一步推進的產出及點子。為立論尋找背書的環節稱作Grounding，我的理解是相關作品、領域和理論的集結，有點類似拉出廣度和深度、更有方向的文獻探討吧。以上這些將協力研究者導出Strong Concepts，亦即從具體案例中提煉，可被討論、繼承和轉化的性質與設計想法。
 

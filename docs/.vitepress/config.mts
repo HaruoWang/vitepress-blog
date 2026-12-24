@@ -242,6 +242,7 @@ export default defineConfig({
             { text: '構築的解剖', link: '/pov/design/tectonic' },
             { text: '研究的累積', link: '/pov/design/research' },
             { text: '資訊設計是什麼', link: '/pov/design/information-design' },
+            { text: '參與式敘述物件是什麼', link: '/pov/design/pd-prototype' },
           ]
         },
         {
