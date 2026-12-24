@@ -1,5 +1,5 @@
 ---
-description: 對於臺科大115-1「參與式敘述物件」課程的回應，也是給自己的回顧
+description: 對於臺科大115-1「參與式敘事物件」課程的回應，也是給自己的回顧
 head:
   - - link
     - rel: canonical
@@ -9,25 +9,25 @@ head:
       content: https://haruowang.vercel.app/pov/design/pd-prototype.html
   - - meta
     - property: og:title
-      content: 參與式敘述物件是什麼
+      content: 參與式敘事物件是什麼
   - - meta
     - name: og:description
-      content: 對於臺科大115-1「參與式敘述物件」課程的回應，也是給自己的回顧
+      content: 對於臺科大115-1「參與式敘事物件」課程的回應，也是給自己的回顧
   - - meta
     - name: og:image
       content: /design/pd1.webp
   - - meta
     - property: twitter:title
-      content: 參與式敘述物件是什麼
+      content: 參與式敘事物件是什麼
   - - meta
     - name: twitter:description
-      content: 對於臺科大115-1「參與式敘述物件」課程的回應，也是給自己的回顧
+      content: 對於臺科大115-1「參與式敘事物件」課程的回應，也是給自己的回顧
   - - meta
     - name: twitter:image
       content: https://haruowang.vercel.app/design/pd1.webp
 ---
 
-# 參與式敘述物件是什麼
+# 參與式敘事物件是什麼
 
 <p><Badge type="info" text="🌱 Seedlings" /></P>
 
@@ -35,7 +35,7 @@ head:
 
 ## 序言
 
-參與式敘述物件正如其名，是一門結合兩大概念的學問。目標不單純是辦一場參與式設計工作坊，也不僅止於做出精妙卻帶有距離感的物件。
+參與式敘事物件正如其名，是一門結合兩大概念的學問。目標不單純是辦一場參與式設計工作坊，也不僅止於做出精妙卻帶有距離感的物件。
 
 要回顧那些在籌備活動外學到和延伸的知識，著實令人思考了一下呈現方式。在Diegetic Prototype的部分，我將以較為理性的列點進行整理。關於Participatory Design的段落，則選擇回到文章形式。
 
